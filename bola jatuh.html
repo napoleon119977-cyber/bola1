@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bola Jatuh - Animasi</title>
+  <style>
+    :root{
+      --bg: #eef2f6;
+      --table: #8b5e3c;
+      --floor: #d9d9d9;
+      --ball: #ff6b6b;
+      --table-height: 140px; /* tinggi meja dari bottom */
+      --floor-height: 60px;
+      --scene-height: 640px;
+      --ball-size: 48px;
+      --fall-duration: 1.05s; /* durasi jatuh + bounce */
+      --loop-delay: 0.6s;
+    }
+
+    /* Reset & center */
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background:linear-gradient(180deg,var(--bg),#dbe6ef);
+      font-family:system-ui,Segoe UI,Roboto,Helvetica,Arial;
+      color:#222;
+      padding:24px;
+    }
+
+    /* Scene container */
+    .scene{
+      width:min(900px,92vw);
+      height:var(--scene-height);
+      background:transparent;
+      position:relative;
+      overflow:hidden;
+      border-radius:10px;
+      box-shadow:0 8px 24px rgba(30,40,50,0.12);
